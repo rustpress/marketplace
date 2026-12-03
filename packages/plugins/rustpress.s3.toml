@@ -4,3 +4,9 @@ repository = "rustpress/s3-storage"
 version = "0.1.0"
 url = "https://github.com/rustpress/s3-storage/releases/download/v0.1.0/s3.rpk"
 sha256 = "f02292df6aaafe14ca5e7d77fb868ad4a3bd18aee01827fa7b248f2e79dd4ab6"
+withdrawn = "It cannot be installed. Use 0.1.1."
+
+[[versions]]
+version = "0.1.1"
+url = "https://github.com/rustpress/s3-storage/releases/download/v0.1.1/s3.rpk"
+sha256 = "d96fd3b128df0e8372e2ccfe7743f30a6f4964f1a9f99127a464118e5106dfa7"
