@@ -1,0 +1,7 @@
+repository = "rustpress/marketplace"
+homepage = "https://github.com/goagain/rustpress/tree/main/plugin_samples/auto-summary"
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/rustpress/marketplace/releases/download/rustpress.auto-summary-0.1.0/auto-summary.rpk"
+sha256 = "d8efa713399e1cb0d029d7f3812b54ca806bb413775af99950fa387415c5d08c"

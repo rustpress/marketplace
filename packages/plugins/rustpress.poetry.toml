@@ -1,0 +1,7 @@
+repository = "rustpress/marketplace"
+homepage = "https://github.com/goagain/rustpress/tree/main/plugin_samples/poetry"
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/rustpress/marketplace/releases/download/rustpress.poetry-0.1.0/poetry.rpk"
+sha256 = "2c408894acb1a0052ed78bc44327290f607dd4f841048fcff65986209ec1b005"

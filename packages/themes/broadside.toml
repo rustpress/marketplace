@@ -1,0 +1,7 @@
+repository = "rustpress/marketplace"
+homepage = "https://github.com/goagain/rustpress/tree/main/theme_samples/broadside"
+
+[[versions]]
+version = "1.0.0"
+url = "https://github.com/rustpress/marketplace/releases/download/broadside-1.0.0/broadside-1.0.0.zip"
+sha256 = "e76b527b21dcc0acbeb402e7c80b542a9728a3e3f7376e4c6401dcbecf50190c"

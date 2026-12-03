@@ -1,0 +1,51 @@
+name: Index
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python tools/test_build_index.py
+      - run: python tools/build_index.py --previous base/packages
+
+  publish:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    concurrency: publish
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python tools/test_build_index.py
+      - run: python tools/build_index.py --output dist/v1/index.json
+      # Servers read the index from this branch, which has no history
+      - working-directory: dist
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init --quiet --initial-branch index
+          git add .
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit --quiet -m "Index for ${{ github.sha }}"
+          git push --force "https://x-access-token:$TOKEN@github.com/${{ github.repository }}.git" index

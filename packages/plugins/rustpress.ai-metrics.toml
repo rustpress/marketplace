@@ -1,0 +1,7 @@
+repository = "rustpress/marketplace"
+homepage = "https://github.com/goagain/rustpress/tree/main/plugin_samples/ai_metrics"
+
+[[versions]]
+version = "0.1.0"
+url = "https://github.com/rustpress/marketplace/releases/download/rustpress.ai-metrics-0.1.0/ai_metrics.rpk"
+sha256 = "8c35d2d4d16d998ff64b8aa47596d41147b7a5490a1934a224d8063c7c06a05a"
