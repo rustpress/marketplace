@@ -10,3 +10,8 @@ withdrawn = "It cannot be installed. Use 0.1.1."
 version = "0.1.1"
 url = "https://github.com/rustpress/s3-storage/releases/download/v0.1.1/s3.rpk"
 sha256 = "d96fd3b128df0e8372e2ccfe7743f30a6f4964f1a9f99127a464118e5106dfa7"
+
+[[versions]]
+version = "0.2.0"
+url = "https://github.com/rustpress/s3-storage/releases/download/v0.2.0/s3.rpk"
+sha256 = "374b7b014c42dc50ff7479cf5622f50165ba0384a9eaa1cc30d594e339a488c1"
