@@ -1,0 +1,151 @@
+{
+ "packages": [
+  {
+   "kind": "plugin",
+   "id": "rustpress.ai-metrics",
+   "name": "AI Metrics",
+   "description": "Counts the AI tokens used by each plugin and model, for Prometheus.",
+   "author": "RustPress",
+   "homepage": "https://github.com/goagain/rustpress/tree/main/plugin_samples/ai_metrics",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "api": "1.0",
+     "permissions": [
+      "ai:usage"
+     ],
+     "optional_permissions": [],
+     "url": "https://github.com/rustpress/marketplace/releases/download/rustpress.ai-metrics-0.1.0/ai_metrics.rpk",
+     "sha256": "8c35d2d4d16d998ff64b8aa47596d41147b7a5490a1934a224d8063c7c06a05a",
+     "size": 25095
+    }
+   ]
+  },
+  {
+   "kind": "plugin",
+   "id": "rustpress.auto-summary",
+   "name": "Auto Summary",
+   "description": "Fills in the description and category of new entries with AI when you leave them empty.",
+   "author": "RustPress",
+   "homepage": "https://github.com/goagain/rustpress/tree/main/plugin_samples/auto-summary",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "api": "1.0",
+     "permissions": [
+      "ai:chat",
+      "post:list_category",
+      "post:write"
+     ],
+     "optional_permissions": [],
+     "url": "https://github.com/rustpress/marketplace/releases/download/rustpress.auto-summary-0.1.0/auto-summary.rpk",
+     "sha256": "d8efa713399e1cb0d029d7f3812b54ca806bb413775af99950fa387415c5d08c",
+     "size": 27925
+    }
+   ]
+  },
+  {
+   "kind": "plugin",
+   "id": "rustpress.poetry",
+   "name": "Poetry",
+   "description": "Starts every new blog post with a line from a Shakespeare sonnet.",
+   "author": "RustPress",
+   "homepage": "https://github.com/goagain/rustpress/tree/main/plugin_samples/poetry",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "api": "1.0",
+     "permissions": [
+      "post:write"
+     ],
+     "optional_permissions": [],
+     "url": "https://github.com/rustpress/marketplace/releases/download/rustpress.poetry-0.1.0/poetry.rpk",
+     "sha256": "2c408894acb1a0052ed78bc44327290f607dd4f841048fcff65986209ec1b005",
+     "size": 32418
+    }
+   ]
+  },
+  {
+   "kind": "plugin",
+   "id": "rustpress.products",
+   "name": "Products",
+   "description": "A small product catalog that sells through payment links.",
+   "author": "RustPress",
+   "homepage": "https://github.com/goagain/rustpress/tree/main/plugin_samples/products",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "api": "1.0",
+     "permissions": [
+      "post:write"
+     ],
+     "optional_permissions": [],
+     "url": "https://github.com/rustpress/marketplace/releases/download/rustpress.products-0.1.0/products.rpk",
+     "sha256": "4c633a65cc57cd053cd1de1b29b99702606952af14e4b9124e14cfdf9a65c7ee",
+     "size": 38985
+    }
+   ]
+  },
+  {
+   "kind": "plugin",
+   "id": "rustpress.s3",
+   "name": "S3 Storage",
+   "description": "Stores images and other uploads in S3 or a compatible service, and serves them from your CDN.",
+   "author": "RustPress",
+   "homepage": "https://github.com/rustpress/s3-storage",
+   "versions": [
+    {
+     "version": "0.2.0",
+     "api": "1.2",
+     "permissions": [
+      "media:store"
+     ],
+     "optional_permissions": [],
+     "url": "https://github.com/rustpress/s3-storage/releases/download/v0.2.0/s3.rpk",
+     "sha256": "374b7b014c42dc50ff7479cf5622f50165ba0384a9eaa1cc30d594e339a488c1",
+     "size": 50584
+    },
+    {
+     "version": "0.1.1",
+     "api": "1.1",
+     "permissions": [
+      "media:store"
+     ],
+     "optional_permissions": [],
+     "url": "https://github.com/rustpress/s3-storage/releases/download/v0.1.1/s3.rpk",
+     "sha256": "d96fd3b128df0e8372e2ccfe7743f30a6f4964f1a9f99127a464118e5106dfa7",
+     "size": 52009
+    },
+    {
+     "version": "0.1.0",
+     "api": "1.1",
+     "permissions": [
+      "media:store"
+     ],
+     "optional_permissions": [],
+     "url": "https://github.com/rustpress/s3-storage/releases/download/v0.1.0/s3.rpk",
+     "sha256": "f02292df6aaafe14ca5e7d77fb868ad4a3bd18aee01827fa7b248f2e79dd4ab6",
+     "size": 49515,
+     "withdrawn": "It cannot be installed. Use 0.1.1."
+    }
+   ]
+  },
+  {
+   "kind": "theme",
+   "id": "broadside",
+   "name": "Broadside",
+   "description": "A printed poster for your work: two inks, heavy rules and very large titles",
+   "author": "RustPress",
+   "homepage": "https://github.com/goagain/rustpress/tree/main/theme_samples/broadside",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "api": "1.0",
+     "url": "https://github.com/rustpress/marketplace/releases/download/broadside-1.0.0/broadside-1.0.0.zip",
+     "sha256": "e76b527b21dcc0acbeb402e7c80b542a9728a3e3f7376e4c6401dcbecf50190c",
+     "size": 5615
+    }
+   ]
+  }
+ ]
+}
